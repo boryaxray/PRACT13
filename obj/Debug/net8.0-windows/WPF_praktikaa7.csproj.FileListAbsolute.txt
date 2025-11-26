@@ -1,0 +1,1009 @@
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7.csproj.AssemblyReference.cache
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\Pages\EditPage.g.cs
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\App.g.cs
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7_MarkupCompile.cache
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7_MarkupCompile.lref
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\WPF_praktikaa7.exe
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\WPF_praktikaa7.deps.json
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\WPF_praktikaa7.runtimeconfig.json
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\WPF_praktikaa7.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\WPF_praktikaa7.pdb
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Humanizer.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\System.ClientModel.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Text.Json.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\VisualStudioProjects\WPF_praktikaa7\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\MainWindow.baml
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\Pages\EditPage.baml
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\Pages\MainPage.baml
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7.g.resources
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7.GeneratedMSBuildEditorConfig.editorconfig
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7.AssemblyInfoInputs.cache
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7.AssemblyInfo.cs
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7.csproj.CoreCompileInputs.cache
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_prak.2F94A2F5.Up2Date
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7.dll
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\refint\WPF_praktikaa7.dll
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7.pdb
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7.genruntimeconfig.cache
+D:\VisualStudioProjects\WPF_praktikaa7\obj\Debug\net8.0-windows\ref\WPF_praktikaa7.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7.csproj.AssemblyReference.cache
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\Pages\EditPage.g.cs
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\App.g.cs
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7_MarkupCompile.cache
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7_MarkupCompile.lref
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\refint\WPF_praktikaa7.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7.pdb
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\WPF_praktikaa7.exe
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\WPF_praktikaa7.deps.json
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\WPF_praktikaa7.runtimeconfig.json
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\WPF_praktikaa7.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\WPF_praktikaa7.pdb
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Humanizer.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\System.ClientModel.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\System.Text.Json.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\MainWindow.baml
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\Pages\EditPage.baml
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\Pages\MainPage.baml
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7.g.resources
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7.GeneratedMSBuildEditorConfig.editorconfig
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7.AssemblyInfoInputs.cache
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7.AssemblyInfo.cs
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7.csproj.CoreCompileInputs.cache
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_prak.2F94A2F5.Up2Date
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7.genruntimeconfig.cache
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\ref\WPF_praktikaa7.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\Styles\Colors\ColorPalette.baml
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\Styles\Themes\DarkTheme\DarkTheme.baml
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\Styles\Themes\LightTheme\LightTheme.baml
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\Styles\UI\AddButton.baml
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\Styles\UI\BorderItem.baml
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\Styles\UI\Button.baml
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\Styles\UI\DeleteButton.baml
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\Styles\UI\Grid.baml
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\Styles\UI\Label.baml
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\Styles\UI\MainMenu.baml
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\Styles\UI\TextBox.baml
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\Styles\UI\TextBoxPassword.baml
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\Styles\UI\ValidationStyles.baml
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\WPF_praktikaa7_Content.g.cs
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\MaterialDesignColors.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\MaterialDesignThemes.Wpf.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+D:\ЕКТС\гариев\WPF_praktikaa7\obj\Debug\net8.0-windows\App.baml
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\WPF_praktikaa7.exe
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\WPF_praktikaa7.deps.json
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\WPF_praktikaa7.runtimeconfig.json
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\WPF_praktikaa7.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\WPF_praktikaa7.pdb
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\MaterialDesignColors.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\MaterialDesignThemes.Wpf.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.csproj.AssemblyReference.cache
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\Styles\Colors\ColorPalette.baml
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\Styles\Themes\DarkTheme\DarkTheme.baml
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\Styles\Themes\LightTheme\LightTheme.baml
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\AddButton.baml
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\BorderItem.baml
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\Button.baml
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\DeleteButton.baml
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\Grid.baml
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\Label.baml
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\MainMenu.baml
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\TextBox.baml
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\TextBoxPassword.baml
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\ValidationStyles.baml
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\Pages\EditPage.g.cs
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7_MarkupCompile.cache
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7_MarkupCompile.lref
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\App.baml
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\Pages\EditPage.baml
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.g.resources
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.AssemblyInfoInputs.cache
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.AssemblyInfo.cs
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.csproj.CoreCompileInputs.cache
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.sourcelink.json
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\WPF_prak.2F94A2F5.Up2Date
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\refint\WPF_praktikaa7.dll
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.pdb
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.genruntimeconfig.cache
+C:\Users\st310-02\Documents\yalimov\practica2MainWPF\practica2MainWPF\obj\Debug\net8.0-windows\ref\WPF_praktikaa7.dll
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.csproj.AssemblyReference.cache
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Styles\Colors\ColorPalette.baml
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Styles\Themes\DarkTheme\DarkTheme.baml
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Styles\Themes\LightTheme\LightTheme.baml
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\AddButton.baml
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\BorderItem.baml
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\Button.baml
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\DeleteButton.baml
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\Grid.baml
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\Label.baml
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\MainMenu.baml
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\TextBox.baml
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\TextBoxPassword.baml
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\ValidationStyles.baml
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Pages\RoleForm.g.cs
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\App.g.cs
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7_MarkupCompile.cache
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7_MarkupCompile.lref
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\WPF_praktikaa7.exe
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\WPF_praktikaa7.deps.json
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\WPF_praktikaa7.runtimeconfig.json
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\WPF_praktikaa7.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\WPF_praktikaa7.pdb
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Humanizer.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\MaterialDesignColors.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\MaterialDesignThemes.Wpf.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\System.ClientModel.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\System.Text.Json.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\ЕКТС\гариев\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Pages\EditPage.g.cs
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\App.baml
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\MainWindow.baml
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Pages\EditPage.baml
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Pages\MainPage.baml
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Pages\RoleForm.baml
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.g.resources
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.GeneratedMSBuildEditorConfig.editorconfig
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.AssemblyInfoInputs.cache
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.AssemblyInfo.cs
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.csproj.CoreCompileInputs.cache
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.sourcelink.json
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\WPF_prak.2F94A2F5.Up2Date
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.dll
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\refint\WPF_praktikaa7.dll
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.pdb
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.genruntimeconfig.cache
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\ref\WPF_praktikaa7.dll
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Pages\RoleList.g.cs
+D:\ЕКТС\гариев\practica2MainWPF\obj\Debug\net8.0-windows\Pages\RoleList.baml
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\WPF_praktikaa7.exe
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\WPF_praktikaa7.deps.json
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\WPF_praktikaa7.runtimeconfig.json
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\WPF_praktikaa7.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\WPF_praktikaa7.pdb
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Humanizer.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\MaterialDesignColors.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\MaterialDesignThemes.Wpf.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\System.ClientModel.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\System.Text.Json.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.csproj.AssemblyReference.cache
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Styles\Colors\ColorPalette.baml
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Styles\Themes\DarkTheme\DarkTheme.baml
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Styles\Themes\LightTheme\LightTheme.baml
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\AddButton.baml
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\BorderItem.baml
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\Button.baml
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\DeleteButton.baml
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\Grid.baml
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\Label.baml
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\MainMenu.baml
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\TextBox.baml
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\TextBoxPassword.baml
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\ValidationStyles.baml
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Pages\EditPage.g.cs
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Pages\RoleForm.g.cs
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Pages\RoleList.g.cs
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\App.g.cs
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7_MarkupCompile.cache
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7_MarkupCompile.lref
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\App.baml
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\MainWindow.baml
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Pages\EditPage.baml
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Pages\MainPage.baml
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Pages\RoleForm.baml
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\Pages\RoleList.baml
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.g.resources
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.GeneratedMSBuildEditorConfig.editorconfig
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.AssemblyInfoInputs.cache
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.AssemblyInfo.cs
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.csproj.CoreCompileInputs.cache
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.sourcelink.json
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\WPF_prak.2F94A2F5.Up2Date
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\refint\WPF_praktikaa7.dll
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.pdb
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.genruntimeconfig.cache
+D:\VisualStudioProjects\WPF_praktika12_NEW\practica2MainWPF\obj\Debug\net8.0-windows\ref\WPF_praktikaa7.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\WPF_praktikaa7.exe
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\WPF_praktikaa7.deps.json
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\WPF_praktikaa7.runtimeconfig.json
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\WPF_praktikaa7.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\WPF_praktikaa7.pdb
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Humanizer.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\MaterialDesignColors.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\MaterialDesignThemes.Wpf.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Build.Locator.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyModel.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Microsoft.Xaml.Behaviors.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\Mono.TextTemplating.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\System.Composition.AttributedModel.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\System.Composition.Convention.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\System.Composition.Hosting.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\System.Composition.Runtime.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\System.Composition.TypedParts.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.csproj.AssemblyReference.cache
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Styles\Colors\ColorPalette.baml
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Styles\Themes\DarkTheme\DarkTheme.baml
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Styles\Themes\LightTheme\LightTheme.baml
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\AddButton.baml
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\BorderItem.baml
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\Button.baml
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\DeleteButton.baml
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\Grid.baml
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\Label.baml
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\MainMenu.baml
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\Panel.baml
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\TextBox.baml
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\TextBoxPassword.baml
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Styles\UI\ValidationStyles.baml
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Pages\EditPage.g.cs
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Pages\MainPage.g.cs
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Pages\RoleForm.g.cs
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Pages\RoleList.g.cs
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7_MarkupCompile.cache
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7_MarkupCompile.lref
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\App.baml
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Pages\EditPage.baml
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Pages\MainPage.baml
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Pages\RoleForm.baml
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Pages\RoleList.baml
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.g.resources
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.AssemblyInfoInputs.cache
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.AssemblyInfo.cs
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.csproj.CoreCompileInputs.cache
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\WPF_prak.2F94A2F5.Up2Date
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\refint\WPF_praktikaa7.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.pdb
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\WPF_praktikaa7.genruntimeconfig.cache
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\ref\WPF_praktikaa7.dll
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Pages\RoleUsersPage.g.cs
+C:\Users\alek7\OneDrive\Рабочий стол\practica2MainWPF\obj\Debug\net8.0-windows\Pages\RoleUsersPage.baml

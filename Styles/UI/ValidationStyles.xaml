@@ -1,0 +1,27 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes">
+
+    <!-- Стиль для TextBox с ошибкой валидации --><!--
+    <Style x:Key="MaterialDesignErrorTextBox" TargetType="TextBox" BasedOn="{StaticResource MaterialDesignFilledTextField}">
+        <Style.Triggers>
+            <Trigger Property="Validation.HasError" Value="true">
+                <Setter Property="BorderBrush" Value="{DynamicResource ErrorBorder}"/>
+                <Setter Property="Background" Value="{DynamicResource ErrorBackground}"/>
+                <Setter Property="ToolTip" Value="{Binding RelativeSource={RelativeSource Self}, Path=(Validation.Errors)[0].ErrorContent}"/>
+            </Trigger>
+        </Style.Triggers>
+    </Style>
+
+    --><!-- Стиль для DatePicker с ошибкой валидации --><!--
+    <Style x:Key="MaterialDesignErrorDatePicker" TargetType="DatePicker" BasedOn="{StaticResource MaterialDesignFilledDatePicker}">
+        <Style.Triggers>
+            <Trigger Property="Validation.HasError" Value="true">
+                <Setter Property="BorderBrush" Value="{DynamicResource ErrorBorder}"/>
+                <Setter Property="Background" Value="{DynamicResource ErrorBackground}"/>
+                <Setter Property="ToolTip" Value="{Binding RelativeSource={RelativeSource Self}, Path=(Validation.Errors)[0].ErrorContent}"/>
+            </Trigger>
+        </Style.Triggers>
+    </Style>-->
+
+</ResourceDictionary>
